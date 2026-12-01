@@ -1,5 +1,7 @@
 # NEC Voltage Drop, Watts-to-Amps & Conduit Fill Reference Formulas
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/wirecalcs-com "Verified by NoLoginTools.org")
+
 Lightweight zero-dependency Python reference based on **NEC Chapter 9 Table 8** copper resistance constants and **NEC 210.19 / 215.2** 3% branch-circuit voltage drop guidelines.
 
 Interactive browser calculators with full aluminum/copper tables and conduit fill visuals are hosted at **[WireCalcs](https://wirecalcs.com/)**.
